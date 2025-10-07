@@ -2,6 +2,11 @@ html {
 font-size: calc(15.5px + 0.2vw);
 }
 
+.left{
+    float: left;
+    height: 60px;
+}
+
 .wrapper {
     margin: 0 auto;
     width: 100%;
@@ -14,6 +19,9 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    opacity: 0;
+    animation: fadeIn 0.4s ease-out forwards;
+    animation-delay: 0.1s;
 }
 
 .title {
@@ -84,6 +92,9 @@ main {
     overflow: auto;
     margin-bottom: 0px;
     background-color: #1D7874;
+    opacity: 0;
+    animation: fadeIn 0.4s ease-out forwards;
+    animation-delay: 0.3s;
 }
 
 aside {
@@ -114,8 +125,22 @@ footer {
     padding: 15px;
     margin-bottom: 0px;
     text-align: center;
+    opacity: 0;
+    animation: fadeIn 0.4s ease-out forwards;
+    animation-delay: 0.5s;
 }
 
 footer p {
     margin: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
