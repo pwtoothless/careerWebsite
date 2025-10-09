@@ -121,6 +121,10 @@ aside h2 {
     margin: 0 auto 1em auto; /* Center the block and add bottom margin */
 }
 
+.rightimg {
+    float: right;
+}
+
 footer {
     background-color: #0AD3FF;
     padding: 15px;
